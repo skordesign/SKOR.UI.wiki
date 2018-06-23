@@ -9,5 +9,5 @@
                           CenterColor="#c471ed"
                           EndColor="#f64f59">
 ```
-## StartColor, CenterColor, EndColor are your button's gradient, you can ignore CenterColor
-## Image is your button's overlay
+#### StartColor, CenterColor, EndColor are your button's gradient, you can ignore CenterColor
+#### Image is your button's overlay
