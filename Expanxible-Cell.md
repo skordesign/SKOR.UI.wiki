@@ -1,0 +1,27 @@
+#Usage
+```xml
+
+ <ListView ItemsSource="{Binding Items}" HasUnevenRows="True">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <c:ExpanxibleCell IsDetailShown="{Binding IsShow}"
+                                        DetailHeight="200"
+                                        TapMasterToShowDetail="True">
+                        <c:ExpanxibleCell.Master>
+                            <Frame>
+                                <Label Text="{Binding Index}" />
+                            </Frame>
+                        </c:ExpanxibleCell.Master>
+                        <c:ExpanxibleCell.Detail>
+                            <Frame BackgroundColor="LightGray">
+                                <Grid>
+                                    <Label TextColor="White"
+                                           Text="{Binding Index}" />
+                                </Grid>
+                            </Frame>
+                        </c:ExpanxibleCell.Detail>
+                    </c:ExpanxibleCell>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+```
